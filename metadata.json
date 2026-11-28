@@ -1,0 +1,6 @@
+{
+  "name": "Stick Clash",
+  "description": "A vibrant stickman arena fighting game where you battle rivals and bosses across six arenas, earn coins, and unlock weapons and gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
